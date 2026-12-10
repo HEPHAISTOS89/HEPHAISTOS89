@@ -23,65 +23,30 @@ THEMES = {
 
 PAGE_W = 846   # width of the README column on a desktop profile page
 CELL_W = 423   # two cells side by side fill that column exactly
-CELL_H = 186
+CELL_H = 118
 
 PROJECTS = [
-    {
-        "slug": "kinetic", "name": "Kinetic", "tag": "CLAUDE CODE PLUGIN", "live": False,
-        "group": "AGENTS",
-        "lines": ["A team of agents designs a mobile app, three",
-                  "blind critics review it, and a deterministic",
-                  "engine scores the result before it ships."],
-        "stack": "Claude Code · Python · Flutter · Swift · Kotlin",
-    },
-    {
-        "slug": "prismora", "name": "Prismora", "tag": "PRIVATE", "live": False, "link": False,
-        "group": "AGENTS",
-        "lines": ["Codex plugin. A design system for coding agents:",
-                  "every page has to pass real browser journeys",
-                  "before it ships. Demo on request."],
-        "stack": "Codex · Node.js · Python · Playwright",
-    },
-    {
-        "slug": "sightpole", "name": "Sightpole", "tag": "LIVE", "live": True,
-        "group": "DATA AND ROAD SAFETY",
-        "lines": ["Road-safety analytics for 15 Texas counties.",
-                  "Network screening and near-miss detection on",
-                  "public TxDOT data, served from AWS."],
-        "stack": "Python · FastAPI · React · Three.js · AWS",
-    },
-    {
-        "slug": "roadalyx", "name": "Roadalyx", "tag": "LIVE", "live": True,
-        "group": "DATA AND ROAD SAFETY",
-        "lines": ["Crash analytics for the TxDOT Lubbock District.",
-                  "24,261 injury crashes on a map you can filter",
-                  "down to a single record."],
-        "stack": "Python · FastAPI · React · AWS Lambda",
-    },
-    {
-        "slug": "lumefs", "name": "LumeFS", "tag": "MACOS APP", "live": False,
-        "group": "APPS",
-        "lines": ["Native macOS storage monitor for local AI",
-                  "workloads. APFS, NFS, I/O and quotas in one",
-                  "SwiftUI app. Won the TCL Challenge at HackWesTX."],
-        "stack": "Swift · SwiftUI · macOS 14+",
-    },
-    {
-        "slug": "hitmeup", "name": "HitMeUp", "tag": "WEB APP", "live": False,
-        "group": "APPS",
-        "lines": ["Student-only campus services marketplace.",
-                  "Live map, request chat and location sharing",
-                  "that needs consent from both sides."],
-        "stack": "Next.js · TypeScript · Supabase · MapLibre",
-    },
-    {
-        "slug": "protly", "name": "Protly", "tag": "APP STORE · GOOGLE PLAY", "live": True,
-        "group": "APPS",
-        "lines": ["A protein tracking app I designed, built and",
-                  "shipped on my own, from the Flutter app to",
-                  "the backend and the release pipeline."],
-        "stack": "Flutter · Next.js · Supabase · Fastlane",
-    },
+    {"slug": "kinetic", "name": "Kinetic", "group": "AGENTS", "live": False,
+     "lines": ["My Claude Code plugin: a few agents design a",
+               "mobile app, then blind critics score it."]},
+    {"slug": "prismora", "name": "Prismora", "group": "AGENTS", "live": False, "link": False,
+     "lines": ["A Codex plugin that won't ship a page until it",
+               "passes real browser tests. Private for now."]},
+    {"slug": "sightpole", "name": "Sightpole", "group": "DATA AND ROAD SAFETY", "live": True,
+     "lines": ["Finds the risky roads and near-misses in 15",
+               "Texas counties, before the crashes happen."]},
+    {"slug": "roadalyx", "name": "Roadalyx", "group": "DATA AND ROAD SAFETY", "live": True,
+     "lines": ["Every injury crash in the Lubbock District,",
+               "24,261 of them, on one map you can dig into."]},
+    {"slug": "lumefs", "name": "LumeFS", "group": "APPS", "live": False,
+     "lines": ["A Mac app that shows what local AI is doing",
+               "to your disk. Won its track at HackWesTX."]},
+    {"slug": "hitmeup", "name": "HitMeUp", "group": "APPS", "live": False,
+     "lines": ["Students helping students on campus, without",
+               "anyone's location going public."]},
+    {"slug": "protly", "name": "Protly", "group": "APPS", "live": True,
+     "lines": ["My protein tracking app. I built and shipped",
+               "it alone, on the App Store and Google Play."]},
 ]
 
 
@@ -149,33 +114,24 @@ def cell_style(t):
     )
 
 
-def cell(t, index, name, lines, stack, tag="", live=False, link=True):
-    """One entry of the work index: no frame, a hairline underneath.
-
-    Everything is left-aligned so both columns read the same way, and the
-    cell still looks right when the columns stack on a narrow screen.
-    """
-    body = f'<text class="mono faint" x="1" y="36">{escape(index)}</text>\n'
-    if live:
-        body += '<circle class="ember" cx="35" cy="32" r="3"/>\n'
-        body += f'<text class="mono ink" x="45" y="36">{escape(tag)}</text>\n'
-    elif tag:
-        body += f'<text class="mono muted" x="31" y="36">{escape(tag)}</text>\n'
+def cell(t, name, lines, live=False, link=True):
+    """One project: name, two plain lines, a hairline underneath."""
     arrow = '<tspan class="go" dx="7" dy="-1">\u2197</tspan>' if link else ''
-    body += f'<text class="sans name ink" x="0" y="74">{escape(name)}{arrow}</text>\n'
+    body = f'<text class="sans name ink" x="0" y="34">{escape(name)}{arrow}</text>\n'
+    if live:
+        body += (f'<circle class="ember" cx="{CELL_W - 64}" cy="25" r="3"/>'
+                 f'<text class="mono faint" x="{CELL_W - 24}" y="29" text-anchor="end">LIVE</text>\n')
     for i, line in enumerate(lines):
-        body += (f'<text class="sans desc muted" x="0" y="{100 + i * 20}">'
+        body += (f'<text class="sans desc muted" x="0" y="{64 + i * 21}">'
                  f"{escape(line)}</text>\n")
-    body += f'<text class="mono stack faint" x="1" y="{CELL_H - 22}">{escape(stack)}</text>\n'
     body += f'<path d="M0 {CELL_H - .5}H{CELL_W}" stroke="{t["line"]}"/>\n'
     return svg(CELL_W, CELL_H, cell_style(t), body, f'{name}: {" ".join(lines)}')
 
 
-def group(t, label, count):
-    """A quiet category label inside the work list: no rule, just text."""
-    width, height = PAGE_W, 30
-    body = (f'<text class="mono ember" x="1" y="22">{escape(label)}</text>\n'
-            f'<text class="mono faint" x="{width - 1}" y="22" text-anchor="end">{count:02d}</text>\n')
+def group(t, label):
+    """A quiet category label inside the list."""
+    width, height = PAGE_W, 34
+    body = f'<text class="mono ember" x="1" y="26">{escape(label)}</text>\n'
     return svg(width, height, base_style(t), body, label.title())
 
 
@@ -195,17 +151,14 @@ def main():
     for theme, t in THEMES.items():
         files = {
             "hero": hero(t),
-            "rule-work": rule(t, "SELECTED WORK", f"{len(PROJECTS):02d} PROJECTS"),
+            "rule-work": rule(t, "WHAT I'VE BUILT"),
             "rule-toolbox": rule(t, "TOOLBOX"),
-            "rule-outside": rule(t, "OUTSIDE THE CODE"),
             "footer": footer(t),
         }
-        for i, p in enumerate(PROJECTS, 1):
-            files[f'work-{p["slug"]}'] = cell(t, f"{i:02d}", p["name"], p["lines"],
-                                              p["stack"], p["tag"], p["live"], p.get("link", True))
+        for p in PROJECTS:
+            files[f'work-{p["slug"]}'] = cell(t, p["name"], p["lines"], p["live"], p.get("link", True))
         for g in dict.fromkeys(p["group"] for p in PROJECTS):
-            n = sum(p["group"] == g for p in PROJECTS)
-            files["group-" + g.lower().replace(" ", "-")] = group(t, g, n)
+            files["group-" + g.lower().replace(" ", "-")] = group(t, g)
         for name, content in files.items():
             (OUT / f"{name}-{theme}.svg").write_text(content, encoding="utf-8")
     print(f"wrote {len(list(OUT.glob('*.svg')))} files to {OUT}")

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="423" height="186" viewBox="0 0 423 186" fill="none" role="img" aria-label="HitMeUp: Student-only campus services marketplace. Live map, request chat and location sharing that needs consent from both sides.">
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="118" viewBox="0 0 423 118" fill="none" role="img" aria-label="HitMeUp: Students helping students on campus, without anyone's location going public.">
 <style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
@@ -8,12 +8,8 @@
 .stack{letter-spacing:.02em}
 .go{font-size:15px;font-weight:400;fill:#ff8a4c}
 </style>
-<text class="mono faint" x="1" y="36">06</text>
-<text class="mono muted" x="31" y="36">WEB APP</text>
-<text class="sans name ink" x="0" y="74">HitMeUp<tspan class="go" dx="7" dy="-1">↗</tspan></text>
-<text class="sans desc muted" x="0" y="100">Student-only campus services marketplace.</text>
-<text class="sans desc muted" x="0" y="120">Live map, request chat and location sharing</text>
-<text class="sans desc muted" x="0" y="140">that needs consent from both sides.</text>
-<text class="mono stack faint" x="1" y="164">Next.js · TypeScript · Supabase · MapLibre</text>
-<path d="M0 185.5H423" stroke="#30363d"/>
+<text class="sans name ink" x="0" y="34">HitMeUp<tspan class="go" dx="7" dy="-1">↗</tspan></text>
+<text class="sans desc muted" x="0" y="64">Students helping students on campus, without</text>
+<text class="sans desc muted" x="0" y="85">anyone's location going public.</text>
+<path d="M0 117.5H423" stroke="#30363d"/>
 </svg>

@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="36" viewBox="0 0 846 36" fill="none" role="img" aria-label="Outside The Code">
-<style>
-.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
-.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
-.ink{fill:#1f2328}.muted{fill:#59636e}.faint{fill:#8c959f}.ember{fill:#c2410c}
-</style>
-<path d="M0 .5H846" stroke="#d1d9e0"/>
-<text class="mono ink" x="1" y="25">OUTSIDE THE CODE</text>
-</svg>
