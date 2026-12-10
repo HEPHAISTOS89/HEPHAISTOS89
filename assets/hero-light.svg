@@ -1,26 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="236" viewBox="0 0 846 236" fill="none" role="img" aria-label="Data products, built end to end. From raw public data to a live interface.">
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="214" viewBox="0 0 846 214" fill="none" role="img" aria-label="Ryan Sepkap. Native AI builder. Computer science grad student and research assistant at Texas Tech.">
 <style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
 .ink{fill:#1f2328}.muted{fill:#59636e}.faint{fill:#8c959f}.ember{fill:#c2410c}
-.h{font-size:46px;font-weight:600;letter-spacing:-.025em}
-.sub{font-size:18px;letter-spacing:-.005em}
-.grid{fill:#c8d1da}
-.track{stroke:#1f2328;stroke-width:1.25;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.2s cubic-bezier(.6,0,.2,1) both}
-.node{fill:#1f2328;animation:show .5s ease-out both}
-.end{fill:#c2410c;animation:show .5s ease-out 2.1s both}
-.ring{stroke:#c2410c;stroke-width:1;transform-box:fill-box;transform-origin:center;animation:pulse 3.2s ease-out 2.4s infinite both}
-@keyframes draw{from{stroke-dashoffset:1}}
-@keyframes show{from{opacity:0}}
-@keyframes pulse{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(3.4);opacity:0}}
-@media (prefers-reduced-motion:reduce){.track,.node,.end{animation:none}.ring{animation:none;opacity:0}}
+.h{font-size:50px;font-weight:600;letter-spacing:-.03em}
+.sub{font-size:17px;letter-spacing:-.005em}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}
+.caret{fill:#c2410c;animation:blink 1.1s steps(1) 1.4s infinite}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.rise,.caret{animation:none}}
 </style>
-<text class="mono" x="1" y="26"><tspan class="ink">HEPHAISTOS89</tspan><tspan class="faint" dx="12">/</tspan><tspan class="muted" dx="12">TEXAS TECH</tspan><tspan class="faint" dx="12">/</tspan><tspan class="muted" dx="12">LUBBOCK, TX</tspan></text>
-<text class="sans h ink" x="0" y="112">Data products,</text>
-<text class="sans h ink" x="0" y="164">built end to end.</text>
-<text class="sans sub muted" x="1" y="208">From raw public data to a live interface.</text>
-<g class="grid"><circle cx="576" cy="46" r="1.5"/><circle cx="600" cy="46" r="1.5"/><circle cx="624" cy="46" r="1.5"/><circle cx="648" cy="46" r="1.5"/><circle cx="672" cy="46" r="1.5"/><circle cx="696" cy="46" r="1.5"/><circle cx="720" cy="46" r="1.5"/><circle cx="744" cy="46" r="1.5"/><circle cx="768" cy="46" r="1.5"/><circle cx="792" cy="46" r="1.5"/><circle cx="816" cy="46" r="1.5"/><circle cx="576" cy="70" r="1.5"/><circle cx="600" cy="70" r="1.5"/><circle cx="624" cy="70" r="1.5"/><circle cx="648" cy="70" r="1.5"/><circle cx="672" cy="70" r="1.5"/><circle cx="696" cy="70" r="1.5"/><circle cx="720" cy="70" r="1.5"/><circle cx="744" cy="70" r="1.5"/><circle cx="768" cy="70" r="1.5"/><circle cx="792" cy="70" r="1.5"/><circle cx="840" cy="70" r="1.5"/><circle cx="576" cy="94" r="1.5"/><circle cx="600" cy="94" r="1.5"/><circle cx="624" cy="94" r="1.5"/><circle cx="648" cy="94" r="1.5"/><circle cx="672" cy="94" r="1.5"/><circle cx="696" cy="94" r="1.5"/><circle cx="720" cy="94" r="1.5"/><circle cx="744" cy="94" r="1.5"/><circle cx="768" cy="94" r="1.5"/><circle cx="792" cy="94" r="1.5"/><circle cx="816" cy="94" r="1.5"/><circle cx="840" cy="94" r="1.5"/><circle cx="576" cy="118" r="1.5"/><circle cx="600" cy="118" r="1.5"/><circle cx="624" cy="118" r="1.5"/><circle cx="648" cy="118" r="1.5"/><circle cx="672" cy="118" r="1.5"/><circle cx="696" cy="118" r="1.5"/><circle cx="744" cy="118" r="1.5"/><circle cx="792" cy="118" r="1.5"/><circle cx="816" cy="118" r="1.5"/><circle cx="840" cy="118" r="1.5"/><circle cx="576" cy="142" r="1.5"/><circle cx="600" cy="142" r="1.5"/><circle cx="624" cy="142" r="1.5"/><circle cx="648" cy="142" r="1.5"/><circle cx="672" cy="142" r="1.5"/><circle cx="696" cy="142" r="1.5"/><circle cx="720" cy="142" r="1.5"/><circle cx="744" cy="142" r="1.5"/><circle cx="768" cy="142" r="1.5"/><circle cx="792" cy="142" r="1.5"/><circle cx="816" cy="142" r="1.5"/><circle cx="840" cy="142" r="1.5"/><circle cx="576" cy="166" r="1.5"/><circle cx="600" cy="166" r="1.5"/><circle cx="648" cy="166" r="1.5"/><circle cx="696" cy="166" r="1.5"/><circle cx="720" cy="166" r="1.5"/><circle cx="744" cy="166" r="1.5"/><circle cx="768" cy="166" r="1.5"/><circle cx="792" cy="166" r="1.5"/><circle cx="816" cy="166" r="1.5"/><circle cx="840" cy="166" r="1.5"/><circle cx="600" cy="190" r="1.5"/><circle cx="624" cy="190" r="1.5"/><circle cx="648" cy="190" r="1.5"/><circle cx="672" cy="190" r="1.5"/><circle cx="696" cy="190" r="1.5"/><circle cx="720" cy="190" r="1.5"/><circle cx="744" cy="190" r="1.5"/><circle cx="768" cy="190" r="1.5"/><circle cx="792" cy="190" r="1.5"/><circle cx="816" cy="190" r="1.5"/><circle cx="840" cy="190" r="1.5"/></g>
-<polyline class="track" pathLength="1" points="576,190 624,166 672,166 720,118 768,118 816,70 840,46"/>
-<circle class="node" style="animation-delay:0.25s" cx="576" cy="190" r="2.6"/><circle class="node" style="animation-delay:0.53s" cx="624" cy="166" r="2.6"/><circle class="node" style="animation-delay:0.81s" cx="672" cy="166" r="2.6"/><circle class="node" style="animation-delay:1.09s" cx="720" cy="118" r="2.6"/><circle class="node" style="animation-delay:1.37s" cx="768" cy="118" r="2.6"/><circle class="node" style="animation-delay:1.65s" cx="816" cy="70" r="2.6"/>
-<circle class="ring" cx="840" cy="46" r="4"/><circle class="end" cx="840" cy="46" r="4"/>
+<text class="mono rise" x="1" y="24"><tspan class="ink">HEPHAISTOS89</tspan><tspan class="faint" dx="12">/</tspan><tspan class="muted" dx="12">TEXAS TECH</tspan><tspan class="faint" dx="12">/</tspan><tspan class="muted" dx="12">LUBBOCK, TX</tspan></text>
+<text class="sans h ink rise d1" x="-2" y="100">Ryan Sepkap</text>
+<text class="sans h muted rise d2" x="-2" y="156">Native AI builder<tspan class="caret" dx="4">_</tspan></text>
+<text class="sans sub faint rise d3" x="0" y="199">Computer science grad student and research assistant at Texas Tech.</text>
 </svg>
