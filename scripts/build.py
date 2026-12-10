@@ -40,13 +40,13 @@ PROJECTS = [
                "24,261 of them, on one map you can dig into."]},
     {"slug": "lumefs", "name": "LumeFS", "group": "APPS", "live": False,
      "lines": ["A Mac app that shows what local AI is doing",
-               "to your disk. Won its track at HackWesTX."]},
+               "to your disk. Won its track at the HackWesTX hackathon."]},
     {"slug": "hitmeup", "name": "HitMeUp", "group": "APPS", "live": False,
      "lines": ["Students helping students on campus, without",
                "anyone's location going public."]},
     {"slug": "protly", "name": "Protly", "group": "APPS", "live": True,
-     "lines": ["My protein tracking app. I built and shipped",
-               "it alone, on the App Store and Google Play."]},
+     "lines": ["I founded it. A nutrition app that turns your",
+               "meals into personal guidance, on iOS and Android."]},
 ]
 
 
@@ -87,10 +87,10 @@ def hero(t):
         f'<text class="sans h ink rise d1" x="-2" y="100">Ryan Sepkap</text>\n'
         f'<text class="sans h muted rise d2" x="-2" y="156">Native AI builder<tspan class="caret" dx="4">_</tspan></text>\n'
         f'<text class="sans sub faint rise d3" x="0" y="199">'
-        f"Computer science grad student and research assistant at Texas Tech.</text>\n"
+        f"Computer science grad student at Texas Tech. Founder of Protly.</text>\n"
     )
     return svg(width, height, style, body,
-               "Ryan Sepkap. Native AI builder. Computer science grad student and research assistant at Texas Tech.")
+               "Ryan Sepkap. Native AI builder. Computer science grad student at Texas Tech. Founder of Protly.")
 
 
 
