@@ -1,5 +1,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=2"><img src="assets/hero-light.svg?v=2" width="846" alt="Ryan Sepkap. Native AI builder. Computer science grad student and research assistant at Texas Tech."></picture>
 
+[Portfolio](https://ryan-sepkap-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ryan-sepkap-59706126b) · [ysepkapy@ttu.edu](mailto:ysepkapy@ttu.edu)
+
 I'm Ryan. I study computer science at Texas Tech and work in the TransTech Lab, where I build tools on top of Texas crash data. Before Lubbock, I spent two years as a DevOps engineer at Crédit Agricole in France, alongside my engineering degree.
 
 I like to build the whole thing myself: the data pipeline, the API, the interface, and more and more the agents that work on top of them.
@@ -30,7 +32,5 @@ Try them: [sightpole.vercel.app](https://sightpole.vercel.app) · [Roadalyx dash
 **Methods**&nbsp;&nbsp; Negative Binomial safety models · Empirical Bayes · surrogate safety measures (TTC, PET, DRAC) · Kalman smoothing
 
 <br>
-
-[Portfolio](https://ryan-sepkap-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ryan-sepkap-59706126b) · [ysepkapy@ttu.edu](mailto:ysepkapy@ttu.edu)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=2"><img src="assets/footer-light.svg?v=2" width="846" alt="Lubbock, Texas"></picture>
