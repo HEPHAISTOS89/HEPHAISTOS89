@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="34" viewBox="0 0 846 34" fill="none" role="img" aria-label="Data And Road Safety">
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="40" viewBox="0 0 846 40" fill="none" role="img" aria-label="Data And Road Safety">
 <style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
-.ink{fill:#f0f6fc}.muted{fill:#9198a1}.faint{fill:#6e7681}.ember{fill:#ff8a4c}
+.ink{fill:#FFFFFF}.muted{fill:#c9d1d9}.faint{fill:#8b949e}.accent{fill:#ff4d47}.scarlet{fill:#E90802}.on{fill:#FFFFFF}
 </style>
-<text class="mono ember" x="1" y="26">DATA AND ROAD SAFETY</text>
+<path class="scarlet" d="M0 12H176L167 30H0Z"/>
+<text class="mono on" x="9" y="25" style="font-size:10.5px;font-weight:700;letter-spacing:.12em">DATA AND ROAD SAFETY</text>
 </svg>

@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="423" height="118" viewBox="0 0 423 118" fill="none" role="img" aria-label="Prismora: A Codex plugin that won't ship a page until it passes real browser tests. Private for now.">
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="118" viewBox="0 0 423 118" fill="none" role="img" aria-label="Prismora: A Codex plugin that won't ship a page until it passes real browser tests, click by click.">
 <style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
-.ink{fill:#f0f6fc}.muted{fill:#9198a1}.faint{fill:#6e7681}.ember{fill:#ff8a4c}
+.ink{fill:#FFFFFF}.muted{fill:#c9d1d9}.faint{fill:#8b949e}.accent{fill:#ff4d47}.scarlet{fill:#E90802}.on{fill:#FFFFFF}
 .name{font-size:21px;font-weight:600;letter-spacing:-.015em}
 .desc{font-size:13.5px}
 .stack{letter-spacing:.02em}
-.go{font-size:15px;font-weight:400;fill:#ff8a4c}
+.go{font-size:15px;font-weight:700;fill:#ff4d47}
 </style>
-<text class="sans name ink" x="0" y="34">Prismora</text>
+<text class="sans name ink" x="0" y="34">Prismora<tspan class="go" dx="7" dy="-1">↗</tspan></text>
 <text class="sans desc muted" x="0" y="64">A Codex plugin that won't ship a page until it</text>
-<text class="sans desc muted" x="0" y="85">passes real browser tests. Private for now.</text>
+<text class="sans desc muted" x="0" y="85">passes real browser tests, click by click.</text>
 <path d="M0 117.5H423" stroke="#30363d"/>
 </svg>
