@@ -8,7 +8,7 @@
 .stack{letter-spacing:.02em}
 .go{font-size:15px;font-weight:400;fill:#ff8a4c}
 </style>
-<text class="mono faint" x="1" y="36">04</text>
+<text class="mono faint" x="1" y="36">06</text>
 <text class="mono muted" x="31" y="36">WEB APP</text>
 <text class="sans name ink" x="0" y="74">HitMeUp<tspan class="go" dx="7" dy="-1">↗</tspan></text>
 <text class="sans desc muted" x="0" y="100">Student-only campus services marketplace.</text>
