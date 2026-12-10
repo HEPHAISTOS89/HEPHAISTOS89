@@ -115,14 +115,15 @@ def cell_style(t):
     )
 
 
-def cell(t, name, lines, live=False, link=True):
+def cell(t, name, lines, live=False, link=True, last=False):
     """One project: name, two plain lines, a hairline underneath."""
     arrow = '<tspan class="go" dx="7" dy="-1">\u2197</tspan>' if link else ''
     body = f'<text class="sans name ink" x="0" y="34">{escape(name)}{arrow}</text>\n'
     for i, line in enumerate(lines):
         body += (f'<text class="sans desc muted" x="0" y="{64 + i * 21}">'
                  f"{escape(line)}</text>\n")
-    body += f'<path d="M0 {CELL_H - .5}H{CELL_W}" stroke="{t["line"]}"/>\n'
+    if not last:  # the final card closes the list, so it needs no hairline
+        body += f'<path d="M0 {CELL_H - .5}H{CELL_W}" stroke="{t["line"]}"/>\n'
     return svg(CELL_W, CELL_H, cell_style(t), body, f'{name}: {" ".join(lines)}')
 
 
@@ -142,7 +143,8 @@ def main():
             "rule-work": rule(t, "WHAT I'VE BUILT"),
         }
         for p in PROJECTS:
-            files[f'work-{p["slug"]}'] = cell(t, p["name"], p["lines"], p["live"], p.get("link", True))
+            files[f'work-{p["slug"]}'] = cell(t, p["name"], p["lines"], p["live"], p.get("link", True),
+                                                last=p is PROJECTS[-1])
         for g in dict.fromkeys(p["group"] for p in PROJECTS):
             files["group-" + g.lower().replace(" ", "-")] = group(t, g)
         for name, content in files.items():
