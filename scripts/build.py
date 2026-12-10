@@ -133,16 +133,6 @@ def group(t, label):
     return svg(width, height, base_style(t), body, label.title())
 
 
-def footer(t):
-    width, height = PAGE_W, 40
-    body = (
-        f'<path d="M0 .5H{width}" stroke="{t["line"]}"/>\n'
-        f'<text class="mono faint" x="1" y="27">33.58° N  101.85° W</text>\n'
-        f'<text class="mono faint" x="{width - 1}" y="27" text-anchor="end">'
-        f"LUBBOCK, TEXAS</text>\n"
-    )
-    return svg(width, height, base_style(t), body, "Lubbock, Texas")
-
 
 def main():
     OUT.mkdir(exist_ok=True)
@@ -150,8 +140,6 @@ def main():
         files = {
             "hero": hero(t),
             "rule-work": rule(t, "WHAT I'VE BUILT"),
-            "rule-toolbox": rule(t, "TOOLBOX"),
-            "footer": footer(t),
         }
         for p in PROJECTS:
             files[f'work-{p["slug"]}'] = cell(t, p["name"], p["lines"], p["live"], p.get("link", True))

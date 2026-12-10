@@ -19,18 +19,3 @@ I like to build the whole thing myself: the data pipeline, the API, the interfac
 <a href="https://github.com/HEPHAISTOS89/LumeFS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-lumefs-dark.svg?v=3"><img src="assets/work-lumefs-light.svg?v=3" width="423" alt="LumeFS. A Mac app that shows what local AI is doing to your disk. Won its track at the HackWesTX hackathon."></picture></a><a href="https://github.com/HEPHAISTOS89/hitmeup"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-hitmeup-dark.svg?v=3"><img src="assets/work-hitmeup-light.svg?v=3" width="423" alt="HitMeUp. Students helping students on campus, without anyone's location going public."></picture></a><a href="https://protly.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-protly-dark.svg?v=3"><img src="assets/work-protly-light.svg?v=3" width="423" alt="Protly. I founded it. A nutrition app that turns your meals into personal guidance, on iOS and Android."></picture></a>
 
 Try them: [sightpole.vercel.app](https://sightpole.vercel.app) · [Roadalyx dashboard](https://i2swgeojg6x3hacixkymlgrei40hcxso.lambda-url.us-east-2.on.aws/) · [protly.app](https://protly.app)
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-toolbox-dark.svg?v=3"><img src="assets/rule-toolbox-light.svg?v=3" width="846" alt="Toolbox"></picture>
-
-**Languages**&nbsp;&nbsp; Python · TypeScript · Swift · SQL<br>
-**Agents**&nbsp;&nbsp; Claude Code and Codex plugins · multi-agent workflows<br>
-**Backend**&nbsp;&nbsp; FastAPI · PostgreSQL · Supabase<br>
-**Cloud**&nbsp;&nbsp; AWS Lambda · S3 · EventBridge · API Gateway · CloudWatch · Vercel<br>
-**Interface**&nbsp;&nbsp; React · Next.js · Three.js · MapLibre · SwiftUI · Flutter<br>
-**Methods**&nbsp;&nbsp; Negative Binomial safety models · Empirical Bayes · surrogate safety measures (TTC, PET, DRAC) · Kalman smoothing
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=3"><img src="assets/footer-light.svg?v=3" width="846" alt="Lubbock, Texas"></picture>
