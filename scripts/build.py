@@ -68,7 +68,7 @@ def base_style(t):
 
 
 def hero(t):
-    """Name, role, one factual line, and three small agents at work on the right."""
+    """Name, role, one factual line. Text only: it rises in, then a caret blinks."""
     width, height = PAGE_W, 214
     style = base_style(t) + (
         ".h{font-size:50px;font-weight:600;letter-spacing:-.03em}\n"
@@ -78,14 +78,7 @@ def hero(t):
         f".caret{{fill:{t['ember']};animation:blink 1.1s steps(1) 1.4s infinite}}\n"
         "@keyframes rise{from{opacity:0;transform:translateY(10px)}}\n"
         "@keyframes blink{50%{opacity:0}}\n"
-        ".tag{font-size:9.5px}\n"
-        ".bob{animation:bob .6s ease-in-out infinite alternate}.b1{animation-delay:-.2s}.b2{animation-delay:-.4s}\n"
-        ".eyes{transform-box:fill-box;transform-origin:center;animation:look 4s steps(1) infinite}\n"
-        f".stop{{animation:ping 3s ease-out infinite}}\n"
-        "@keyframes bob{to{transform:translateY(-2px)}}\n"
-        "@keyframes look{0%{transform:scaleY(1)}92%{transform:scaleY(.15)}96%{transform:scaleY(1)}}\n"
-        f"@keyframes ping{{0%,8%{{stroke:{t['ember']}}}30%{{stroke:{t['line']}}}}}\n"
-        "@media (prefers-reduced-motion:reduce){.rise,.caret,.bob,.eyes,.stop{animation:none}}\n"
+        "@media (prefers-reduced-motion:reduce){.rise,.caret{animation:none}}\n"
     )
     body = (
         f'<text class="mono rise" x="1" y="24"><tspan class="ink">HEPHAISTOS89</tspan>'
@@ -95,44 +88,10 @@ def hero(t):
         f'<text class="sans h muted rise d2" x="-2" y="156">Native AI builder<tspan class="caret" dx="4">_</tspan></text>\n'
         f'<text class="sans sub faint rise d3" x="0" y="199">'
         f"Computer science grad student and research assistant at Texas Tech.</text>\n"
-    ) + agents(t)
+    )
     return svg(width, height, style, body,
                "Ryan Sepkap. Native AI builder. Computer science grad student and research assistant at Texas Tech.")
 
-
-def agents(t):
-    """Three small agents walk a plan -> build -> check loop, one stop each, never colliding."""
-    stations = [("PLAN", 640, 66), ("BUILD", 804, 66), ("CHECK", 722, 158)]
-    pts = [(x, y) for _, x, y in stations]
-    legs = [((pts[i][0] - pts[i - 1][0]) ** 2 + (pts[i][1] - pts[i - 1][1]) ** 2) ** .5
-            for i in (1, 2, 0)]
-    total = sum(legs)
-    at = [0, legs[0] / total, (legs[0] + legs[1]) / total, 1]
-    # dwell 12% of the loop at each stop, then walk to the next one
-    key_points = "0;0;{a:.4f};{a:.4f};{b:.4f};{b:.4f};1".format(a=at[1], b=at[2])
-    key_times = "0;.12;.333;.453;.666;.786;1"
-    path = "M{}Z".format(" L".join(f"{x} {y}" for x, y in pts))
-    period = 9
-    out = f'<path id="loop" d="{path}" stroke="{t["line"]}" stroke-dasharray="2 5" class="rise d3"/>\n'
-    for label, x, y in stations:
-        out += (f'<g class="rise d3"><rect class="stop" x="{x - 19}" y="{y - 13}" width="38" height="26" rx="7" '
-                f'fill="{t["bg"]}" stroke="{t["line"]}"/>'
-                f'<text class="mono faint tag" x="{x}" y="{y + 30}" text-anchor="middle">{label}</text></g>\n')
-    colors = [t["ember"], t["ink"], t["muted"]]
-    for i, c in enumerate(colors):
-        begin = -i * period / 3
-        out += (
-            f'<g><animateMotion dur="{period}s" begin="{begin}s" repeatCount="indefinite" '
-            f'calcMode="linear" keyPoints="{key_points}" keyTimes="{key_times}"><mpath href="#loop"/></animateMotion>'
-            f'<g transform="scale(1.25)"><g class="bob b{i}">'
-            f'<path d="M0 -12V-16" stroke="{c}" stroke-width="1.5" stroke-linecap="round"/>'
-            f'<circle cx="0" cy="-17.5" r="2" fill="{c}"/>'
-            f'<rect x="-8" y="-11" width="16" height="13" rx="4" fill="{c}"/>'
-            f'<g class="eyes"><rect x="-4.5" y="-7" width="2.2" height="4" rx="1" fill="{t["bg"]}"/>'
-            f'<rect x="2.3" y="-7" width="2.2" height="4" rx="1" fill="{t["bg"]}"/></g>'
-            f'</g></g></g>\n'
-        )
-    return out
 
 
 def rule(t, left, right=""):
