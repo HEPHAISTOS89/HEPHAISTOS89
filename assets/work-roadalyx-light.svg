@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="423" height="186" viewBox="0 0 423 186" fill="none" role="img" aria-label="Roadalyx: Crash analytics for the TxDOT Lubbock District. 24,261 injury crashes, from the district map down to the single record.">
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="186" viewBox="0 0 423 186" fill="none" role="img" aria-label="Roadalyx: Crash analytics for the TxDOT Lubbock District. 24,261 injury crashes on a map you can filter down to a single record.">
 <style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
@@ -13,8 +13,8 @@
 <text class="mono ink" x="45" y="36">LIVE</text>
 <text class="sans name ink" x="0" y="74">Roadalyx<tspan class="go" dx="7" dy="-1">↗</tspan></text>
 <text class="sans desc muted" x="0" y="100">Crash analytics for the TxDOT Lubbock District.</text>
-<text class="sans desc muted" x="0" y="120">24,261 injury crashes, from the district map</text>
-<text class="sans desc muted" x="0" y="140">down to the single record.</text>
+<text class="sans desc muted" x="0" y="120">24,261 injury crashes on a map you can filter</text>
+<text class="sans desc muted" x="0" y="140">down to a single record.</text>
 <text class="mono stack faint" x="1" y="164">Python · FastAPI · React · AWS Lambda</text>
 <path d="M0 185.5H423" stroke="#d1d9e0"/>
 </svg>

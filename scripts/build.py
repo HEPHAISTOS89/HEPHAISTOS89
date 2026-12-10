@@ -36,15 +36,15 @@ PROJECTS = [
     {
         "slug": "roadalyx", "name": "Roadalyx", "tag": "LIVE", "live": True,
         "lines": ["Crash analytics for the TxDOT Lubbock District.",
-                  "24,261 injury crashes, from the district map",
-                  "down to the single record."],
+                  "24,261 injury crashes on a map you can filter",
+                  "down to a single record."],
         "stack": "Python · FastAPI · React · AWS Lambda",
     },
     {
         "slug": "lumefs", "name": "LumeFS", "tag": "MACOS APP", "live": False,
         "lines": ["Native macOS storage monitor for local AI",
                   "workloads. APFS, NFS, I/O and quotas in one",
-                  "SwiftUI app, with evidence-backed alerts."],
+                  "SwiftUI app. Won the TCL Challenge at HackWesTX."],
         "stack": "Swift · SwiftUI · macOS 14+",
     },
     {
@@ -53,6 +53,13 @@ PROJECTS = [
                   "Live map, request chat and location sharing",
                   "that needs consent from both sides."],
         "stack": "Next.js · TypeScript · Supabase · MapLibre",
+    },
+    {
+        "slug": "protly", "name": "Protly", "tag": "APP STORE · GOOGLE PLAY", "live": True,
+        "lines": ["A protein tracking app I designed, built and",
+                  "shipped on my own, from the Flutter app to",
+                  "the backend and the release pipeline."],
+        "stack": "Flutter · Next.js · Supabase · Fastlane",
     },
 ]
 
@@ -75,59 +82,29 @@ def base_style(t):
 
 
 def hero(t):
-    width, height = PAGE_W, 236
-    cols, rows, step = 12, 7, 24
-    x0, y0 = width - 6 - (cols - 1) * step, 46
-
-    def at(col, row):
-        return x0 + col * step, y0 + row * step
-
-    track = [(0, 6), (2, 5), (4, 5), (6, 3), (8, 3), (10, 1), (11, 0)]
-    on_track = set(track)
-
-    dots = "".join(
-        f'<circle cx="{at(c, r)[0]}" cy="{at(c, r)[1]}" r="1.5"/>'
-        for r in range(rows) for c in range(cols) if (c, r) not in on_track
-    )
-    points = " ".join(f"{x},{y}" for x, y in (at(c, r) for c, r in track))
-    nodes = "".join(
-        f'<circle class="node" style="animation-delay:{0.25 + i * 0.28:.2f}s" '
-        f'cx="{at(c, r)[0]}" cy="{at(c, r)[1]}" r="2.6"/>'
-        for i, (c, r) in enumerate(track[:-1])
-    )
-    ex, ey = at(*track[-1])
-
+    """Name, role, one factual line. Text only: it rises in, then a caret blinks."""
+    width, height = PAGE_W, 214
     style = base_style(t) + (
-        f".h{{font-size:46px;font-weight:600;letter-spacing:-.025em}}\n"
-        f".sub{{font-size:18px;letter-spacing:-.005em}}\n"
-        f".grid{{fill:{t['dot']}}}\n"
-        f".track{{stroke:{t['ink']};stroke-width:1.25;stroke-linejoin:round;stroke-linecap:round;"
-        f"stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.2s cubic-bezier(.6,0,.2,1) both}}\n"
-        f".node{{fill:{t['ink']};animation:show .5s ease-out both}}\n"
-        f".end{{fill:{t['ember']};animation:show .5s ease-out 2.1s both}}\n"
-        f".ring{{stroke:{t['ember']};stroke-width:1;transform-box:fill-box;transform-origin:center;"
-        f"animation:pulse 3.2s ease-out 2.4s infinite both}}\n"
-        "@keyframes draw{from{stroke-dashoffset:1}}\n"
-        "@keyframes show{from{opacity:0}}\n"
-        "@keyframes pulse{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(3.4);opacity:0}}\n"
-        "@media (prefers-reduced-motion:reduce){.track,.node,.end{animation:none}"
-        ".ring{animation:none;opacity:0}}\n"
+        ".h{font-size:50px;font-weight:600;letter-spacing:-.03em}\n"
+        ".sub{font-size:17px;letter-spacing:-.005em}\n"
+        ".rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}\n"
+        ".d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}\n"
+        f".caret{{fill:{t['ember']};animation:blink 1.1s steps(1) 1.4s infinite}}\n"
+        "@keyframes rise{from{opacity:0;transform:translateY(10px)}}\n"
+        "@keyframes blink{50%{opacity:0}}\n"
+        "@media (prefers-reduced-motion:reduce){.rise,.caret{animation:none}}\n"
     )
     body = (
-        f'<text class="mono" x="1" y="26"><tspan class="ink">HEPHAISTOS89</tspan>'
+        f'<text class="mono rise" x="1" y="24"><tspan class="ink">HEPHAISTOS89</tspan>'
         f'<tspan class="faint" dx="12">/</tspan><tspan class="muted" dx="12">TEXAS TECH</tspan>'
         f'<tspan class="faint" dx="12">/</tspan><tspan class="muted" dx="12">LUBBOCK, TX</tspan></text>\n'
-        f'<text class="sans h ink" x="0" y="112">Data products,</text>\n'
-        f'<text class="sans h ink" x="0" y="164">built end to end.</text>\n'
-        f'<text class="sans sub muted" x="1" y="208">From raw public data to a live interface.</text>\n'
-        f'<g class="grid">{dots}</g>\n'
-        f'<polyline class="track" pathLength="1" points="{points}"/>\n'
-        f"{nodes}\n"
-        f'<circle class="ring" cx="{ex}" cy="{ey}" r="4"/>'
-        f'<circle class="end" cx="{ex}" cy="{ey}" r="4"/>\n'
+        f'<text class="sans h ink rise d1" x="-2" y="100">Ryan Sepkap</text>\n'
+        f'<text class="sans h muted rise d2" x="-2" y="156">Native AI builder<tspan class="caret" dx="4">_</tspan></text>\n'
+        f'<text class="sans sub faint rise d3" x="0" y="199">'
+        f"Computer science grad student and research assistant at Texas Tech.</text>\n"
     )
     return svg(width, height, style, body,
-               "Data products, built end to end. From raw public data to a live interface.")
+               "Ryan Sepkap. Native AI builder. Computer science grad student and research assistant at Texas Tech.")
 
 
 def rule(t, left, right=""):
@@ -191,6 +168,7 @@ def main():
             "hero": hero(t),
             "rule-work": rule(t, "SELECTED WORK", f"{len(PROJECTS):02d} PROJECTS"),
             "rule-toolbox": rule(t, "TOOLBOX"),
+            "rule-outside": rule(t, "OUTSIDE THE CODE"),
             "footer": footer(t),
         }
         for i, p in enumerate(PROJECTS, 1):
