@@ -9,7 +9,6 @@
 .go{font-size:15px;font-weight:400;fill:#c2410c}
 </style>
 <text class="sans name ink" x="0" y="34">Sightpole<tspan class="go" dx="7" dy="-1">↗</tspan></text>
-<circle class="ember" cx="359" cy="25" r="3"/><text class="mono faint" x="399" y="29" text-anchor="end">LIVE</text>
 <text class="sans desc muted" x="0" y="64">Finds the risky roads and near-misses in 15</text>
 <text class="sans desc muted" x="0" y="85">Texas counties, before the crashes happen.</text>
 <path d="M0 117.5H423" stroke="#d1d9e0"/>
