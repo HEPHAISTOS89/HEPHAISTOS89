@@ -8,7 +8,7 @@
 .stack{letter-spacing:.02em}
 .go{font-size:15px;font-weight:400;fill:#c2410c}
 </style>
-<text class="mono faint" x="1" y="36">02</text>
+<text class="mono faint" x="1" y="36">04</text>
 <circle class="ember" cx="35" cy="32" r="3"/>
 <text class="mono ink" x="45" y="36">LIVE</text>
 <text class="sans name ink" x="0" y="74">Roadalyx<tspan class="go" dx="7" dy="-1">↗</tspan></text>

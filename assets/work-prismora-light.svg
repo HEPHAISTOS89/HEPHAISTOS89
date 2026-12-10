@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="186" viewBox="0 0 423 186" fill="none" role="img" aria-label="Prismora: Codex plugin. A design system for coding agents: every page has to pass real browser journeys before it ships. Demo on request.">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
+.ink{fill:#1f2328}.muted{fill:#59636e}.faint{fill:#8c959f}.ember{fill:#c2410c}
+.name{font-size:21px;font-weight:600;letter-spacing:-.015em}
+.desc{font-size:13.5px}
+.stack{letter-spacing:.02em}
+.go{font-size:15px;font-weight:400;fill:#c2410c}
+</style>
+<text class="mono faint" x="1" y="36">02</text>
+<text class="mono muted" x="31" y="36">PRIVATE</text>
+<text class="sans name ink" x="0" y="74">Prismora</text>
+<text class="sans desc muted" x="0" y="100">Codex plugin. A design system for coding agents:</text>
+<text class="sans desc muted" x="0" y="120">every page has to pass real browser journeys</text>
+<text class="sans desc muted" x="0" y="140">before it ships. Demo on request.</text>
+<text class="mono stack faint" x="1" y="164">Codex · Node.js · Python · Playwright</text>
+<path d="M0 185.5H423" stroke="#d1d9e0"/>
+</svg>
