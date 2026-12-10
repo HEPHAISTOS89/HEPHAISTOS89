@@ -1,19 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="214" viewBox="0 0 846 214" fill="none" role="img" aria-label="Ryan Sepkap. Native AI builder. Computer science grad student at Texas Tech. Founder of Protly.">
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="238" viewBox="0 0 846 238" fill="none" role="img" aria-label="Ryan Sepkap. Native AI builder. Computer science grad student at Texas Tech. Founder of Protly.">
 <style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
-.ink{fill:#1f2328}.muted{fill:#59636e}.faint{fill:#8c959f}.ember{fill:#c2410c}
-.h{font-size:50px;font-weight:600;letter-spacing:-.03em}
+.ink{fill:#000000}.muted{fill:#333333}.faint{fill:#757575}.accent{fill:#E90802}.scarlet{fill:#E90802}.on{fill:#FFFFFF}
+.h{font-size:58px;font-weight:700;letter-spacing:-.035em}
+.role{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:30px;font-weight:700;letter-spacing:0}
 .sub{font-size:17px;letter-spacing:-.005em}
-.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
-.d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}
-.caret{fill:#c2410c;animation:blink 1.1s steps(1) 1.4s infinite}
+.rise{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+.d1{animation-delay:.1s}.d3{animation-delay:1.9s}
+.slab{transform-box:fill-box;transform-origin:left;animation:wipe .7s cubic-bezier(.7,0,.2,1) .35s both}
+.cover{animation:type 1.3s steps(17) 0.9s both}
+.caret{animation:type 1.3s steps(17) 0.9s both}
+.blink{animation:blink 1s steps(1) 2.2s infinite}
+.streak{transform-box:fill-box;transform-origin:left;animation:wipe 1s cubic-bezier(.7,0,.2,1) .6s both}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes wipe{from{transform:scaleX(0)}}
+@keyframes type{from{transform:translateX(0)}to{transform:translateX(306px)}}
 @keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.rise,.caret{animation:none}}
+@media (prefers-reduced-motion:reduce){.rise,.slab,.cover,.caret,.blink,.streak{animation:none}.cover{transform:translateX(306px)}.caret{transform:translateX(306px)}}
 </style>
 <text class="mono rise" x="1" y="24"><tspan class="ink">HEPHAISTOS89</tspan><tspan class="faint" dx="12">/</tspan><tspan class="muted" dx="12">TEXAS TECH</tspan><tspan class="faint" dx="12">/</tspan><tspan class="muted" dx="12">LUBBOCK, TX</tspan></text>
-<text class="sans h ink rise d1" x="-2" y="100">Ryan Sepkap</text>
-<text class="sans h muted rise d2" x="-2" y="156">Native AI builder<tspan class="caret" dx="4">_</tspan></text>
-<text class="sans sub faint rise d3" x="0" y="199">Computer science grad student at Texas Tech. Founder of Protly.</text>
+<text class="sans h ink rise d1" x="-3" y="96">Ryan Sepkap</text>
+<path class="streak" d="M376.0 171H846" stroke="#E90802" stroke-width="2"/>
+<path class="slab scarlet" d="M0 120H392.0L362.0 180H0Z"/>
+<text class="role on" x="22" y="162">NATIVE AI BUILDER</text>
+<clipPath id="tb"><rect x="20" y="120" width="310" height="60"/></clipPath><g clip-path="url(#tb)"><rect class="cover scarlet" x="20" y="124" width="312" height="52"/></g>
+<g class="caret"><rect class="blink on" x="26" y="166" width="14" height="4"/></g>
+<text class="sans sub muted rise d3" x="0" y="222">Computer science grad student at Texas Tech. Founder of Protly.</text>
 </svg>

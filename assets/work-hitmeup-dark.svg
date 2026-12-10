@@ -2,11 +2,11 @@
 <style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
-.ink{fill:#f0f6fc}.muted{fill:#9198a1}.faint{fill:#6e7681}.ember{fill:#ff8a4c}
+.ink{fill:#FFFFFF}.muted{fill:#c9d1d9}.faint{fill:#8b949e}.accent{fill:#ff4d47}.scarlet{fill:#E90802}.on{fill:#FFFFFF}
 .name{font-size:21px;font-weight:600;letter-spacing:-.015em}
 .desc{font-size:13.5px}
 .stack{letter-spacing:.02em}
-.go{font-size:15px;font-weight:400;fill:#ff8a4c}
+.go{font-size:15px;font-weight:700;fill:#ff4d47}
 </style>
 <text class="sans name ink" x="0" y="34">HitMeUp<tspan class="go" dx="7" dy="-1">↗</tspan></text>
 <text class="sans desc muted" x="0" y="64">Students helping students on campus, without</text>

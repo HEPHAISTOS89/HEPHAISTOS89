@@ -15,10 +15,11 @@ SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 
 THEMES = {
-    "light": {"ink": "#1f2328", "muted": "#59636e", "faint": "#8c959f",
-              "line": "#d1d9e0", "dot": "#c8d1da", "ember": "#c2410c", "bg": "#ffffff"},
-    "dark": {"ink": "#f0f6fc", "muted": "#9198a1", "faint": "#6e7681",
-             "line": "#30363d", "dot": "#3d444d", "ember": "#ff8a4c", "bg": "#0d1117"},
+    # Texas Tech brand: black, scarlet #E90802, white, greys #333333 / #757575.
+    "light": {"ink": "#000000", "muted": "#333333", "faint": "#757575", "line": "#d9d9d9",
+              "scarlet": "#E90802", "accent": "#E90802", "on": "#FFFFFF", "bg": "#ffffff"},
+    "dark": {"ink": "#FFFFFF", "muted": "#c9d1d9", "faint": "#8b949e", "line": "#30363d",
+             "scarlet": "#E90802", "accent": "#ff4d47", "on": "#FFFFFF", "bg": "#0d1117"},
 }
 
 PAGE_W = 846   # width of the README column on a desktop profile page
@@ -29,9 +30,9 @@ PROJECTS = [
     {"slug": "kinetic", "name": "Kinetic", "group": "AGENTS", "live": False,
      "lines": ["My Claude Code plugin: a few agents design a",
                "mobile app, then blind critics score it."]},
-    {"slug": "prismora", "name": "Prismora", "group": "AGENTS", "live": False, "link": False,
+    {"slug": "prismora", "name": "Prismora", "group": "AGENTS", "live": False,
      "lines": ["A Codex plugin that won't ship a page until it",
-               "passes real browser tests. Private for now."]},
+               "passes real browser tests, click by click."]},
     {"slug": "sightpole", "name": "Sightpole", "group": "DATA AND ROAD SAFETY", "live": True,
      "lines": ["Finds the risky roads and near-misses in 15",
                "Texas counties, before the crashes happen."]},
@@ -63,46 +64,71 @@ def base_style(t):
         f".sans{{font-family:{SANS}}}\n"
         f".mono{{font-family:{MONO};font-size:11px;letter-spacing:.09em}}\n"
         f".ink{{fill:{t['ink']}}}.muted{{fill:{t['muted']}}}.faint{{fill:{t['faint']}}}"
-        f".ember{{fill:{t['ember']}}}\n"
+        f".accent{{fill:{t['accent']}}}.scarlet{{fill:{t['scarlet']}}}.on{{fill:{t['on']}}}\n"
     )
 
 
 def hero(t):
-    """Name, role, one factual line. Text only: it rises in, then a caret blinks."""
-    width, height = PAGE_W, 214
+    """Name, then a scarlet slab that wipes in and types the role, caret blinking after it."""
+    width, height = PAGE_W, 238
+    role = "NATIVE AI BUILDER"
+    fs = 30                       # mono, so every character is 0.6em wide and typing lands on letters
+    cw = fs * 0.6
+    tx, ty = 22, 162
+    text_w = cw * len(role)
+    slab_w = tx + text_w + 24 + 40
+    top, bot = 120, 180
+    type_start, type_dur = 0.9, 1.3
     style = base_style(t) + (
-        ".h{font-size:50px;font-weight:600;letter-spacing:-.03em}\n"
+        ".h{font-size:58px;font-weight:700;letter-spacing:-.035em}\n"
+        f".role{{font-family:{MONO};font-size:{fs}px;font-weight:700;letter-spacing:0}}\n"
         ".sub{font-size:17px;letter-spacing:-.005em}\n"
-        ".rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}\n"
-        ".d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}\n"
-        f".caret{{fill:{t['ember']};animation:blink 1.1s steps(1) 1.4s infinite}}\n"
+        ".rise{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}\n"
+        ".d1{animation-delay:.1s}.d3{animation-delay:1.9s}\n"
+        ".slab{transform-box:fill-box;transform-origin:left;animation:wipe .7s cubic-bezier(.7,0,.2,1) .35s both}\n"
+        f".cover{{animation:type {type_dur}s steps({len(role)}) {type_start}s both}}\n"
+        f".caret{{animation:type {type_dur}s steps({len(role)}) {type_start}s both}}\n"
+        f".blink{{animation:blink 1s steps(1) {type_start + type_dur}s infinite}}\n"
+        ".streak{transform-box:fill-box;transform-origin:left;animation:wipe 1s cubic-bezier(.7,0,.2,1) .6s both}\n"
         "@keyframes rise{from{opacity:0;transform:translateY(10px)}}\n"
+        "@keyframes wipe{from{transform:scaleX(0)}}\n"
+        f"@keyframes type{{from{{transform:translateX(0)}}to{{transform:translateX({text_w:.0f}px)}}}}\n"
         "@keyframes blink{50%{opacity:0}}\n"
-        "@media (prefers-reduced-motion:reduce){.rise,.caret{animation:none}}\n"
+        "@media (prefers-reduced-motion:reduce){.rise,.slab,.cover,.caret,.blink,.streak{animation:none}"
+        f".cover{{transform:translateX({text_w:.0f}px)}}.caret{{transform:translateX({text_w:.0f}px)}}}}\n"
     )
+    slant = (bot - top) * 0.5
+    slab = f"M0 {top}H{slab_w}L{slab_w - slant} {bot}H0Z"
+    streak_y = bot - 9
     body = (
         f'<text class="mono rise" x="1" y="24"><tspan class="ink">HEPHAISTOS89</tspan>'
         f'<tspan class="faint" dx="12">/</tspan><tspan class="muted" dx="12">TEXAS TECH</tspan>'
         f'<tspan class="faint" dx="12">/</tspan><tspan class="muted" dx="12">LUBBOCK, TX</tspan></text>\n'
-        f'<text class="sans h ink rise d1" x="-2" y="100">Ryan Sepkap</text>\n'
-        f'<text class="sans h muted rise d2" x="-2" y="156">Native AI builder<tspan class="caret" dx="4">_</tspan></text>\n'
-        f'<text class="sans sub faint rise d3" x="0" y="199">'
+        f'<text class="sans h ink rise d1" x="-3" y="96">Ryan Sepkap</text>\n'
+        # a thin scarlet streak that carries the slab's slant to the edge of the page
+        f'<path class="streak" d="M{slab_w - slant + 14} {streak_y}H{width}" stroke="{t["scarlet"]}" stroke-width="2"/>\n'
+        f'<path class="slab scarlet" d="{slab}"/>\n'
+        f'<text class="role on" x="{tx}" y="{ty}">{role}</text>\n'
+        # the cover hides the letters and steps right one character at a time
+        f'<clipPath id="tb"><rect x="{tx - 2}" y="{top}" width="{text_w + 4:.0f}" height="{bot - top}"/></clipPath>'
+        f'<g clip-path="url(#tb)"><rect class="cover scarlet" x="{tx - 2}" y="{top + 4}" width="{text_w + 6:.0f}" height="{bot - top - 8}"/></g>\n'
+        f'<g class="caret"><rect class="blink on" x="{tx + 4}" y="{ty + 4}" width="{cw - 4:.0f}" height="4"/></g>\n'
+        f'<text class="sans sub muted rise d3" x="0" y="222">'
         f"Computer science grad student at Texas Tech. Founder of Protly.</text>\n"
     )
     return svg(width, height, style, body,
                "Ryan Sepkap. Native AI builder. Computer science grad student at Texas Tech. Founder of Protly.")
 
 
-
 def rule(t, left, right=""):
-    width, height = PAGE_W, 36
+    """Section header: scarlet tick, label, hairline to the edge."""
+    width, height = PAGE_W, 40
+    label_w = len(left) * 11 * 0.6 + len(left) * 1.0 + 26
     body = (
-        f'<path d="M0 .5H{width}" stroke="{t["line"]}"/>\n'
-        f'<text class="mono ink" x="1" y="25">{escape(left)}</text>\n'
+        f'<rect class="scarlet" x="0" y="15" width="10" height="10"/>\n'
+        f'<text class="mono ink" x="20" y="24.5" style="font-size:12px;font-weight:700">{escape(left)}</text>\n'
+        f'<path d="M{label_w + 14:.0f} 20.5H{width}" stroke="{t["line"]}"/>\n'
     )
-    if right:
-        body += (f'<text class="mono faint" x="{width - 1}" y="25" '
-                 f'text-anchor="end">{escape(right)}</text>\n')
     return svg(width, height, base_style(t), body, left.title())
 
 
@@ -111,7 +137,7 @@ def cell_style(t):
         ".name{font-size:21px;font-weight:600;letter-spacing:-.015em}\n"
         ".desc{font-size:13.5px}\n"
         ".stack{letter-spacing:.02em}\n"
-        f".go{{font-size:15px;font-weight:400;fill:{t['ember']}}}\n"
+        f".go{{font-size:15px;font-weight:700;fill:{t['accent']}}}\n"
     )
 
 
@@ -128,11 +154,15 @@ def cell(t, name, lines, live=False, link=True, last=False):
 
 
 def group(t, label):
-    """A quiet category label inside the list."""
-    width, height = PAGE_W, 34
-    body = f'<text class="mono ember" x="1" y="26">{escape(label)}</text>\n'
+    """Category tag: white caps on a small scarlet slab, same slant as the header."""
+    width, height = PAGE_W, 40
+    w = len(label) * 10.5 * 0.6 + len(label) * 1.2 + 26
+    body = (
+        f'<path class="scarlet" d="M0 12H{w:.0f}L{w - 9:.0f} 30H0Z"/>\n'
+        f'<text class="mono on" x="9" y="25" style="font-size:10.5px;font-weight:700;letter-spacing:.12em">'
+        f'{escape(label)}</text>\n'
+    )
     return svg(width, height, base_style(t), body, label.title())
-
 
 
 def main():
