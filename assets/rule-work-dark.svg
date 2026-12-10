@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="36" viewBox="0 0 846 36" fill="none" role="img" aria-label="Selected Work">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
+.ink{fill:#f0f6fc}.muted{fill:#9198a1}.faint{fill:#6e7681}.ember{fill:#ff8a4c}
+</style>
+<path d="M0 .5H846" stroke="#30363d"/>
+<text class="mono ink" x="1" y="25">SELECTED WORK</text>
+<text class="mono faint" x="845" y="25" text-anchor="end">05 PROJECTS</text>
+</svg>
