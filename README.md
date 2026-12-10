@@ -2,7 +2,7 @@
 
 [Portfolio](https://ryan-sepkap-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ryan-sepkap-59706126b) · [ysepkapy@ttu.edu](mailto:ysepkapy@ttu.edu)
 
-I'm Ryan. I study computer science at Texas Tech and work in the TransTech Lab, where I build tools on top of Texas crash data. Before Lubbock, I spent two years as a DevOps engineer at Crédit Agricole in France, alongside my engineering degree.
+I'm Ryan. I study computer science at Texas Tech and work in the TransTech Lab, where I build tools on top of Texas crash data. I also founded [Protly](https://protly.app), a health app that turns what you eat into personal nutrition guidance, live on the App Store and Google Play. Before Lubbock, I spent two years as a DevOps engineer at Crédit Agricole in France, alongside my engineering degree.
 
 I like to build the whole thing myself: the data pipeline, the API, the interface, and more and more the agents that work on top of them.
 
