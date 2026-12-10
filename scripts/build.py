@@ -54,13 +54,6 @@ PROJECTS = [
                   "that needs consent from both sides."],
         "stack": "Next.js · TypeScript · Supabase · MapLibre",
     },
-    {
-        "slug": "kinetic", "name": "Kinetic", "tag": "AGENT PLUGIN", "live": False,
-        "lines": ["A mobile design studio for Claude Code.",
-                  "Agents work as a design team, then prove the",
-                  "result with a deterministic engine."],
-        "stack": "Python · Flutter · SwiftUI · Compose",
-    },
 ]
 
 
@@ -198,10 +191,6 @@ def main():
             "hero": hero(t),
             "rule-work": rule(t, "SELECTED WORK", f"{len(PROJECTS):02d} PROJECTS"),
             "rule-toolbox": rule(t, "TOOLBOX"),
-            "work-more": cell(t, "ALL", "Everything else",
-                              ["Earlier coursework, small games and",
-                               "experiments, kept for the record."],
-                              "All repositories"),
             "footer": footer(t),
         }
         for i, p in enumerate(PROJECTS, 1):
