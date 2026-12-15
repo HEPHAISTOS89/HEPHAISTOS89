@@ -27,12 +27,17 @@ CELL_W = 423   # two cells side by side fill that column exactly
 CELL_H = 118
 
 PROJECTS = [
-    {"slug": "tracefold", "name": "Tracefold", "group": "AGENTS", "live": True,
-     "lines": ["My AI agent traces claims to their sources and",
-               "rechecks its conclusions when the evidence changes."]},
-    {"slug": "odyssey", "name": "Odyssey", "group": "AGENTS", "live": True,
-     "lines": ["My agents compare jobs, homes and commutes",
-               "using 90 days of simulated travel and spending."]},
+    {"slug": "tracefold", "name": "Tracefold", "group": "LATEST", "live": True,
+     "lines": ["AI infrastructure that builds persistent",
+               "knowledge, runs its own investigations and",
+               "challenges its own conclusions."]},
+    {"slug": "odyssey", "name": "Odyssey", "group": "LATEST", "live": True,
+     "lines": ["A simulation engine that lets people explore",
+               "several possible versions of their future in",
+               "interactive 3D geographic environments."]},
+    {"slug": "kinetic", "name": "Kinetic", "group": "AGENTS", "live": False,
+     "lines": ["My Claude Code plugin: a few agents design a",
+               "mobile app, then blind critics score it."]},
     {"slug": "prismora", "name": "Prismora", "group": "AGENTS", "live": False,
      "lines": ["A Codex plugin that won't ship a page until it",
                "passes real browser tests, click by click."]},
@@ -151,9 +156,10 @@ def cell(t, name, lines, live=False, link=True, last=False):
     for i, line in enumerate(lines):
         body += (f'<text class="sans desc muted" x="0" y="{64 + i * 21}">'
                  f"{escape(line)}</text>\n")
+    h = CELL_H + 21 * (len(lines) - 2)
     if not last:  # the final card closes the list, so it needs no hairline
-        body += f'<path d="M0 {CELL_H - .5}H{CELL_W}" stroke="{t["line"]}"/>\n'
-    return svg(CELL_W, CELL_H, cell_style(t), body, f'{name}: {" ".join(lines)}')
+        body += f'<path d="M0 {h - .5}H{CELL_W}" stroke="{t["line"]}"/>\n'
+    return svg(CELL_W, h, cell_style(t), body, f'{name}: {" ".join(lines)}')
 
 
 def group(t, label):
@@ -174,6 +180,7 @@ def main():
         files = {
             "hero": hero(t),
             "rule-work": rule(t, "WHAT I'VE BUILT"),
+            "rule-contrib": rule(t, "CONTRIBUTIONS"),
         }
         for p in PROJECTS:
             files[f'work-{p["slug"]}'] = cell(t, p["name"], p["lines"], p["live"], p.get("link", True),
