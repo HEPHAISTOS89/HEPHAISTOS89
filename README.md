@@ -2,13 +2,22 @@
 
 [Portfolio](https://ryan-sepkap-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ryan-sepkap-59706126b) · [ysepkapy@ttu.edu](mailto:ysepkapy@ttu.edu)
 
-I'm Ryan. I study computer science at Texas Tech and work in the TransTech Lab, where I build tools on top of Texas crash data. I also founded [Protly](https://protly.app), a health app that turns what you eat into personal nutrition guidance, live on the App Store and Google Play. Before Lubbock, I spent two years as a DevOps engineer at Crédit Agricole in France, alongside my engineering degree.
-
-I like to build the whole thing myself: the data pipeline, the API, the interface, and more and more the agents that work on top of them.
-
-<br>
+I'm Ryan, a computer science master's student at Texas Tech. I build software for traffic safety analysts at the TransTech Lab and created [Protly](https://protly.app), a nutrition app for iOS and Android. Before moving to Texas, I spent two years in DevOps at Crédit Agricole in France.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-work-dark.svg?v=5"><img src="assets/rule-work-light.svg?v=5" width="846" alt="What I've built"></picture>
+
+**[Tracefold](https://github.com/HEPHAISTOS89/atlas-engram)** · AI agents and document search
+
+Which line in a report supports a claim? Tracefold takes you to the passage or table row. Remove a source and its evidence graph shows which conclusions no longer hold.
+
+[Try Tracefold](https://hephaistos89.github.io/atlas-engram/) · [Watch the demo](https://hephaistos89.github.io/atlas-engram/film/) · [See the benchmarks](https://hephaistos89.github.io/atlas-engram/#/evaluation)
+
+**[Odyssey](https://github.com/HEPHAISTOS89/odyssey)** · 3D simulation and planning
+
+Can you afford to move before your first paycheck? Compare job offers in five US cities. Change the apartment or commute and see how your daily budget changes over 90 days.
+
+[Try Odyssey](https://hephaistos89.github.io/odyssey/) · [Watch the demo](https://hephaistos89.github.io/odyssey/film/) · [Explore the simulation engine](https://github.com/HEPHAISTOS89/odyssey/blob/main/CASE_STUDY.md)
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/group-agents-dark.svg?v=5"><img src="assets/group-agents-light.svg?v=5" width="846" alt="Agents"></picture>
 <a href="https://github.com/HEPHAISTOS89/kinetic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-kinetic-dark.svg?v=5"><img src="assets/work-kinetic-light.svg?v=5" width="423" alt="Kinetic. My Claude Code plugin: a few agents design a mobile app, then blind critics score it."></picture></a><a href="https://github.com/HEPHAISTOS89/prismora"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-prismora-dark.svg?v=5"><img src="assets/work-prismora-light.svg?v=5" width="423" alt="Prismora. A Codex plugin that won't ship a page until it passes real browser tests, click by click."></picture></a>
 
