@@ -27,9 +27,12 @@ CELL_W = 423   # two cells side by side fill that column exactly
 CELL_H = 118
 
 PROJECTS = [
-    {"slug": "kinetic", "name": "Kinetic", "group": "AGENTS", "live": False,
-     "lines": ["My Claude Code plugin: a few agents design a",
-               "mobile app, then blind critics score it."]},
+    {"slug": "tracefold", "name": "Tracefold", "group": "AGENTS", "live": True,
+     "lines": ["My AI agent traces claims to their sources and",
+               "rechecks its conclusions when the evidence changes."]},
+    {"slug": "odyssey", "name": "Odyssey", "group": "AGENTS", "live": True,
+     "lines": ["My agents compare jobs, homes and commutes",
+               "using 90 days of simulated travel and spending."]},
     {"slug": "prismora", "name": "Prismora", "group": "AGENTS", "live": False,
      "lines": ["A Codex plugin that won't ship a page until it",
                "passes real browser tests, click by click."]},

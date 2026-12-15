@@ -5,21 +5,10 @@
 I'm Ryan, a computer science master's student at Texas Tech. I build software for traffic safety analysts at the TransTech Lab and created [Protly](https://protly.app), a nutrition app for iOS and Android. Before moving to Texas, I spent two years in DevOps at Crédit Agricole in France.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-work-dark.svg?v=5"><img src="assets/rule-work-light.svg?v=5" width="846" alt="What I've built"></picture>
-
-**[Tracefold](https://github.com/HEPHAISTOS89/atlas-engram)** · AI agents and document search
-
-Which line in a report supports a claim? Tracefold takes you to the passage or table row. Remove a source and its evidence graph shows which conclusions no longer hold.
-
-[Try Tracefold](https://hephaistos89.github.io/atlas-engram/) · [Watch the demo](https://hephaistos89.github.io/atlas-engram/film/) · [See the benchmarks](https://hephaistos89.github.io/atlas-engram/#/evaluation)
-
-**[Odyssey](https://github.com/HEPHAISTOS89/odyssey)** · 3D simulation and planning
-
-Can you afford to move before your first paycheck? Compare job offers in five US cities. Change the apartment or commute and see how your daily budget changes over 90 days.
-
-[Try Odyssey](https://hephaistos89.github.io/odyssey/) · [Watch the demo](https://hephaistos89.github.io/odyssey/film/) · [Explore the simulation engine](https://github.com/HEPHAISTOS89/odyssey/blob/main/CASE_STUDY.md)
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/group-agents-dark.svg?v=5"><img src="assets/group-agents-light.svg?v=5" width="846" alt="Agents"></picture>
-<a href="https://github.com/HEPHAISTOS89/kinetic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-kinetic-dark.svg?v=5"><img src="assets/work-kinetic-light.svg?v=5" width="423" alt="Kinetic. My Claude Code plugin: a few agents design a mobile app, then blind critics score it."></picture></a><a href="https://github.com/HEPHAISTOS89/prismora"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-prismora-dark.svg?v=5"><img src="assets/work-prismora-light.svg?v=5" width="423" alt="Prismora. A Codex plugin that won't ship a page until it passes real browser tests, click by click."></picture></a>
+<a href="https://github.com/HEPHAISTOS89/atlas-engram"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-tracefold-dark.svg?v=6"><img src="assets/work-tracefold-light.svg?v=6" width="423" alt="Tracefold. My AI agent traces claims to their sources and rechecks its conclusions when the evidence changes."></picture></a><a href="https://github.com/HEPHAISTOS89/odyssey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-odyssey-dark.svg?v=6"><img src="assets/work-odyssey-light.svg?v=6" width="423" alt="Odyssey. My agents compare jobs, homes and commutes using 90 days of simulated travel and spending."></picture></a>
+
+<a href="https://github.com/HEPHAISTOS89/prismora"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-prismora-dark.svg?v=5"><img src="assets/work-prismora-light.svg?v=5" width="423" alt="Prismora. A Codex plugin that won't ship a page until it passes real browser tests, click by click."></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/group-data-and-road-safety-dark.svg?v=5"><img src="assets/group-data-and-road-safety-light.svg?v=5" width="846" alt="Data and road safety"></picture>
 <a href="https://github.com/HEPHAISTOS89/sightpole"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-sightpole-dark.svg?v=5"><img src="assets/work-sightpole-light.svg?v=5" width="423" alt="Sightpole. Finds the risky roads and near-misses in 15 Texas counties, before the crashes happen.."></picture></a><a href="https://github.com/HEPHAISTOS89/roadalyx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-roadalyx-dark.svg?v=5"><img src="assets/work-roadalyx-light.svg?v=5" width="423" alt="Roadalyx. Every injury crash in the Lubbock District, 24,261 of them, on one map you can dig into.."></picture></a>

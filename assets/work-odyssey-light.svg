@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="118" viewBox="0 0 423 118" fill="none" role="img" aria-label="Odyssey: My agents compare jobs, homes and commutes using 90 days of simulated travel and spending.">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:11px;letter-spacing:.09em}
+.ink{fill:#000000}.muted{fill:#333333}.faint{fill:#757575}.accent{fill:#E90802}.scarlet{fill:#E90802}.on{fill:#FFFFFF}
+.name{font-size:21px;font-weight:600;letter-spacing:-.015em}
+.desc{font-size:13.5px}
+.stack{letter-spacing:.02em}
+.go{font-size:15px;font-weight:700;fill:#E90802}
+</style>
+<text class="sans name ink" x="0" y="34">Odyssey<tspan class="go" dx="7" dy="-1">↗</tspan></text>
+<text class="sans desc muted" x="0" y="64">My agents compare jobs, homes and commutes</text>
+<text class="sans desc muted" x="0" y="85">using 90 days of simulated travel and spending.</text>
+<path d="M0 117.5H423" stroke="#d9d9d9"/>
+</svg>
