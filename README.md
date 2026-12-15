@@ -4,6 +4,8 @@
 
 I'm Ryan, a computer science master's student at Texas Tech. I build software for traffic safety analysts at the TransTech Lab and created [Protly](https://protly.app), a nutrition app for iOS and Android. Before moving to Texas, I spent two years in DevOps at Crédit Agricole in France.
 
+<a href="https://github.com/HEPHAISTOS89#js-contribution-activity-description"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HEPHAISTOS89/HEPHAISTOS89/profile-calendar/dark.svg"><img src="https://raw.githubusercontent.com/HEPHAISTOS89/HEPHAISTOS89/profile-calendar/light.svg" width="846" alt="GitHub contributions over the past year, updated daily"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-work-dark.svg?v=5"><img src="assets/rule-work-light.svg?v=5" width="846" alt="What I've built"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/group-agents-dark.svg?v=5"><img src="assets/group-agents-light.svg?v=5" width="846" alt="Agents"></picture>
 <a href="https://github.com/HEPHAISTOS89/atlas-engram"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-tracefold-dark.svg?v=6"><img src="assets/work-tracefold-light.svg?v=6" width="423" alt="Tracefold. My AI agent traces claims to their sources and rechecks its conclusions when the evidence changes."></picture></a><a href="https://github.com/HEPHAISTOS89/odyssey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-odyssey-dark.svg?v=6"><img src="assets/work-odyssey-light.svg?v=6" width="423" alt="Odyssey. My agents compare jobs, homes and commutes using 90 days of simulated travel and spending."></picture></a>
